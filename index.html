@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Sldier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="image-container">
+            <img id="content1" src="images/img1.jpg"
+            class="active">
+            <img id="content2" src="images/img2.jpg">
+            <img id="content3" src="images/img3.jpg">
+            <img id="content4" src="images/img4.jpg">
+        </div>
+
+        <div class="dot-container">
+            <button onclick="dot(1)"></button>
+            <button onclick="dot(2)"></button>
+            <button onclick="dot(3)"></button>
+            <button onclick="dot(4)"></button>
+        </div>
+
+        <div>
+            <button id="prev" onclick="prev()"> &lt; </button>
+            <button id="next" onclick="next()"> &gt; </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
