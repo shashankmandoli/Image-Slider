@@ -36,3 +36,8 @@ function dot(index){
     i = index - 1;
     indicator(index);
 }
+
+// Auto Slide after a fixed interval
+setInterval(() => {
+    next();
+}, 4000);  // change every 4 seconds
